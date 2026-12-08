@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SahiNahi · Indian movie &amp; OTT reviews</title>
+  <meta name="description" content="SahiNahi aggregates Sahi (positive) and Nahi (negative) reviews of Indian movies and OTT shows: Bollywood, Tamil, Telugu, Malayalam, Kannada, Bengali and Marathi.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#1a0d12">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip" href="#app">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" href="#/" aria-label="SahiNahi home">
+        <svg viewBox="0 0 40 40" aria-hidden="true" class="logo-mark">
+          <circle cx="20" cy="20" r="19" fill="var(--saffron)"/>
+          <path d="M20 1a19 19 0 0 1 0 38z" fill="var(--maroon)"/>
+          <path d="M9.5 20.5l4 4 6-7.5" fill="none" stroke="#fffaf0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M24 15l7 10M31 15l-7 10" fill="none" stroke="#fffaf0" stroke-width="3" stroke-linecap="round"/>
+        </svg>
+        <span class="logo-text">Sahi<span>Nahi</span></span>
+      </a>
+      <nav class="nav" aria-label="Main">
+        <a href="#/">Home</a>
+        <a href="#/browse">Browse</a>
+        <a href="#/about">About</a>
+      </nav>
+      <form class="header-search" role="search" data-search>
+        <label for="q" class="sr-only">Search titles</label>
+        <input id="q" name="q" type="search" placeholder="Search titles, cast…" autocomplete="off">
+        <button type="submit" class="icon-btn" aria-label="Search">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M15.5 15.5L21 21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+        </button>
+      </form>
+      <div class="account" id="account"></div>
+      <button class="icon-btn theme-btn" id="theme-toggle" type="button" aria-label="Dark theme" aria-pressed="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="currentColor"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="app" class="wrap" tabindex="-1">
+    <noscript><p>SahiNahi needs JavaScript to show titles and scores.</p></noscript>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p class="demo-note" role="note"><strong>Critic reviews are illustrative demo data.</strong> Critic names and outlets are fictional; no real reviews are quoted. Title facts are real. Poster art is generated.</p>
+      <p>Accounts and ratings are stored only in your browser (demo). <a href="#/about">About &amp; the Certified Sahi rule</a></p>
+      <p class="muted">SahiNahi · a fan-made demo · MIT licensed</p>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/poster.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
